@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day Night Cafe | Coffee & Good Times</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">DAY <span>NIGHT</span> CAFE<span class="dot">.</span></a>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#menu" class="nav-btn">Explore Menu ↗</a>
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">☕ YOUR FAVOURITE HANGOUT SPOT</p>
+    <h1>Good Coffee.<br><span>Great Nights.</span></h1>
+    <p class="hero-text">
+      Where every sip feels special and every moment
+      becomes a beautiful memory.
+    </p>
+    <div class="hero-buttons">
+      <a href="#menu" class="primary-btn">Explore Our Menu ↗</a>
+      <a href="#about" class="secondary-btn">Discover Us</a>
+    </div>
+    <div class="hero-info">
+      <div><strong>01</strong><small>Freshly Brewed</small></div>
+      <div><strong>02</strong><small>Made With Love</small></div>
+      <div><strong>03</strong><small>Good Vibes Only</small></div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000" alt="Coffee in a cafe">
+    <div class="image-tag">☕ Coffee & Conversations</div>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900" alt="Cafe interior">
+  </div>
+  <div class="about-content">
+    <p class="eyebrow">OUR STORY</p>
+    <h2>More Than Just<br><span>A Cafe.</span></h2>
+    <p>
+      Welcome to Day Night Cafe, your place to relax,
+      recharge and reconnect. From delicious coffee to
+      tasty bites, we make every visit memorable.
+    </p>
+    <a href="#contact" class="primary-btn">Visit Our Cafe ↗</a>
+  </div>
+</section>
+
+<section class="menu-section section" id="menu">
+  <div class="section-heading">
+    <p class="eyebrow">TASTE THE DIFFERENCE</p>
+    <h2>Our <span>Popular Menu</span></h2>
+    <p>Good food, great coffee and unforgettable flavours.</p>
+  </div>
+
+  
+<div class="menu-grid">
+
+  <!-- PIZZA -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Pizza">
+    <div class="food-info"><h3>Regular Pizza</h3><p>Delicious regular pizza</p><strong>₹50</strong></div>
+    <button class="add-cart" data-name="Regular Pizza" data-price="50">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Vegetable Cheese Pizza">
+    <div class="food-info"><h3>Vegetable & Cheese Pizza</h3><p>Loaded with vegetables and cheese</p><strong>₹100</strong></div>
+    <button class="add-cart" data-name="Vegetable & Cheese Pizza" data-price="100">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" alt="Paneer Pizza">
+    <div class="food-info"><h3>Paneer Pizza</h3><p>Special paneer topping</p><strong>₹150</strong></div>
+    <button class="add-cart" data-name="Paneer Pizza" data-price="150">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Corn Pizza">
+    <div class="food-info"><h3>Corn Pizza</h3><p>Sweet corn and cheese</p><strong>₹150</strong></div>
+    <button class="add-cart" data-name="Corn Pizza" data-price="150">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Mix Pizza">
+    <div class="food-info"><h3>Mix Pizza</h3><p>Paneer + Corn + Cheese</p><strong>₹200</strong></div>
+    <button class="add-cart" data-name="Mix Pizza" data-price="200">+ Add to Cart</button>
+  </div>
+
+  <!-- SOUTH INDIAN -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600" alt="Idli">
+    <div class="food-info"><h3>Idli</h3><p>Soft and delicious idli</p><strong>₹30</strong></div>
+    <button class="add-cart" data-name="Idli" data-price="30">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="/vada.jpg" alt="Vada">
+    <div class="food-info"><h3>Vada</h3><p>Crispy South Indian vada</p><strong>₹30</strong></div>
+    <button class="add-cart" data-name="Vada" data-price="30">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="/dosa.jpg" alt="Dosa">
+    <div class="food-info"><h3>Dosa</h3><p>Hot and crispy dosa</p><strong>₹50</strong></div>
+    <button class="add-cart" data-name="Dosa" data-price="50">+ Add to Cart</button>
+  </div>
+  <!-- VADA PAV -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600" alt="Simple Vada Pav">
+    <div class="food-info"><h3>Simple Vada Pav</h3><p>Classic Mumbai street food</p><strong>₹15</strong></div>
+    <button class="add-cart" data-name="Simple Vada Pav" data-price="15">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600" alt="Special Vada Pav">
+    <div class="food-info"><h3>Special Vada Pav</h3><p>Special spicy vada pav</p><strong>₹20</strong></div>
+    <button class="add-cart" data-name="Special Vada Pav" data-price="20">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600" alt="Cheese Vada Pav">
+    <div class="food-info"><h3>Cheese Vada Pav</h3><p>Loaded with cheese</p><strong>₹40</strong></div>
+    <button class="add-cart" data-name="Cheese Vada Pav" data-price="40">+ Add to Cart</button>
+  </div>
+
+  <!-- FRENCH FRIES -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600" alt="French Fries">
+    <div class="food-info"><h3>French Fries</h3><p>Golden crispy fries</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="French Fries" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <!-- MOMOS -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Steam Momos">
+    <div class="food-info"><h3>Steam Momos</h3><p>Soft steamed momos</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Steam Momos" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Fry Momos">
+    <div class="food-info"><h3>Fry Momos</h3><p>Crispy fried momos</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Fry Momos" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Kurkure Momos">
+    <div class="food-info"><h3>Kurkure Momos</h3><p>Crunchy kurkure momos</p><strong>₹70</strong></div>
+    <button class="add-cart" data-name="Kurkure Momos" data-price="70">+ Add to Cart</button>
+  </div>
+
+  <!-- PANEER MOMOS -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Steam Paneer Momos">
+    <div class="food-info"><h3>Steam Paneer Momos</h3><p>Paneer-filled steamed momos</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Steam Paneer Momos" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Fry Paneer Momos">
+    <div class="food-info"><h3>Fry Paneer Momos</h3><p>Fried paneer momos</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Fry Paneer Momos" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Kurkure Paneer Momos">
+    <div class="food-info"><h3>Kurkure Paneer Momos</h3><p>Crispy paneer momos</p><strong>₹80</strong></div>
+    <button class="add-cart" data-name="Kurkure Paneer Momos" data-price="80">+ Add to Cart</button>
+  </div>
+
+  <!-- TORNADO -->
+  <div class="food-card">
+    <img src="/tornado.jpg" alt="Tornado Potato">
+    <div class="food-info"><h3>Tornado</h3><p>Crispy spiral potato</p><strong>₹80</strong></div>
+    <button class="add-cart" data-name="Tornado" data-price="80">+ Add to Cart</button>
+  </div>
+
+  <!-- BURGER -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Burger">
+    <div class="food-info"><h3>Burger</h3><p>Fresh and tasty burger</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Burger" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <!-- CHAI AND COFFEE -->
+  <div class="food-card">
+    <img src="/chai.jpg" alt="Chai">
+    <div class="food-info"><h3>Chai</h3><p>Hot Indian tea</p><strong>₹10</strong></div>
+    <button class="add-cart" data-name="Chai" data-price="10">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee">
+    <div class="food-info"><h3>Coffee</h3><p>Fresh hot coffee</p><strong>₹20</strong></div>
+    <button class="add-cart" data-name="Coffee" data-price="20">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600" alt="Cold Coffee">
+    <div class="food-info"><h3>Cold Coffee</h3><p>Chilled creamy coffee</p><strong>₹50</strong></div>
+    <button class="add-cart" data-name="Cold Coffee" data-price="50">+ Add to Cart</button>
+  </div>
+
+  <!-- CHINESE -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600" alt="Noodles">
+    <div class="food-info"><h3>Noodles</h3><p>Hot Chinese noodles</p><strong>₹70</strong></div>
+    <button class="add-cart" data-name="Noodles" data-price="70">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="/manchurian.jpg" alt="Manchurian">
+    <div class="food-info"><h3>Manchurian</h3><p>Spicy Chinese Manchurian</p><strong>₹70</strong></div>
+    <button class="add-cart" data-name="Manchurian" data-price="70">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="/fried rice.jpg" alt="Fried Rice">
+    <div class="food-info"><h3>Fried Rice</h3><p>Delicious Chinese fried rice</p><strong>₹70</strong></div>
+    <button class="add-cart" data-name="Fried Rice" data-price="70">+ Add to Cart</button>
+  </div>
+
+  <!-- SANDWICH -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600" alt="Sandwich">
+    <div class="food-info"><h3>Sandwich</h3><p>Fresh and delicious sandwich</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Sandwich" data-price="60">+ Add to Cart</button>
+  </div>
+
+  <!-- ADDITIONAL ITEMS -->
+  <div class="food-card">
+    <img src="/pav bhaji.jpg" alt="Pav Bhaji">
+    <div class="food-info"><h3>Pav Bhaji</h3><p>Hot and buttery pav bhaji</p><strong>₹70</strong></div>
+    <button class="add-cart" data-name="Pav Bhaji" data-price="70">+ Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="/Misal Pav.jpg" alt="Misal Pav">
+    <div class="food-info"><h3>Misal Pav</h3><p>Spicy Maharashtrian misal pav</p><strong>₹60</strong></div>
+    <button class="add-cart" data-name="Misal Pav" data-price="60">+ Add to Cart</button>
+  </div>
+
+</div>
+<p class="menu-note">* Sambar price is to be confirmed with the cafe.</p>
+
+  </div>
+  <p class="menu-note">* Sample menu and prices. Replace with the cafe's actual menu.</p>
+</section>
+
+<section class="quote-section">
+  <p>“A cup of coffee and a little happiness can change your day.”</p>
+  <span>— DAY NIGHT CAFE</span>
+</section>
+
+<section class="gallery section" id="gallery">
+  <div class="section-heading">
+    <p class="eyebrow">THE CAFE VIBE</p>
+    <h2>Moments & <span>Memories</span></h2>
+  </div>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700" alt="Coffee">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=700" alt="Cafe">
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700" alt="Cafe seating">
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">COME SAY HELLO</p>
+    <h2>Let's Make <span>Memories.</span></h2>
+    <p>Good coffee is waiting for you.</p>
+  </div>
+  <div class="contact-box">
+    <div><span>📍</span><h3>Our Location</h3><p>Indira Chowk , Aside Taj bakery , Arvi</p></div>
+    <div><span>🕒</span><h3>Opening Hours</h3><p>10 Am to 10 Pm </p></div>
+    <div><span>📞</span><h3>Contact Us</h3><p>8766442750</p></div>
+  </div>
+</section>
+
+<section class="cart-section section" id="cart">
+  <div class="section-heading">
+    <p class="eyebrow">YOUR FAVOURITES</p>
+    <h2>Your Shopping <span>Cart</span></h2>
+    <p>Review your items and place your order.</p>
+  </div>
+
+  <div class="cart-container">
+    <div class="cart-items">
+      <h3>Order Summary</h3>
+      <div id="cartItems">
+        <p class="empty-cart">Your cart is empty. Add something delicious!</p>
+      </div>
+
+      <div class="cart-total">
+        <span>Total Amount</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+    </div>
+
+    <div class="checkout-form">
+      <h3>Customer Details</h3>
+
+      <form id="orderForm">
+        <label>Your Name</label>
+        <input type="text" id="customerName" placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="customerPhone"
+          placeholder="10-digit mobile number"
+          pattern="[6-9][0-9]{9}" required>
+
+        <label>Order Type</label>
+        <select id="orderType">
+          <option value="Pickup">Self Pickup</option>
+          <option value="Delivery">Home Delivery</option>
+        </select>
+       
+<label for="customerAddress">Delivery Address</label>
+
+<!-- Delivery Location Map -->
+
+<div class="delivery-map">
+    <h3>📍 Select Your Delivery Location</h3>
+    <p>Find your delivery location around Arvi.</p>
+
+    <button type="button" id="getLocationBtn">
+        Use My Current Location
+    </button>
+
+    <p id="locationStatus">Map centred on Arvi.</p>
+
+    <iframe
+        id="deliveryMap"
+        src="https://maps.google.com/maps?q=Arvi%2C%20Wardha%2C%20Maharashtra&z=14&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+
+    <input type="hidden" id="customerLocation">
+
+    <a id="mapLocationLink" href="#" target="_blank"
+       style="display:none;">
+        View Selected Location
+    </a>
+</div>
+
+
+<textarea
+    id="customerAddress"
+    placeholder="Enter your full delivery address"
+    required>
+</textarea>
+
+
+
+        <label>Special Instructions</label>
+        <textarea id="orderNotes" placeholder="Any special requests?"></textarea>
+
+        <button type="submit" class="checkout-btn">
+          Place Order on WhatsApp ↗
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="#" class="logo">DAY <span>NIGHT</span> CAFE<span class="dot">.</span></a>
+  <p>Made with ♥ for coffee lovers.</p>
+  <p class="copyright">© 2026 Day Night Cafe. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
